@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://manjunadh-abbanaboina.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=640&lines=I+build+AI+agents+that+are+safe+to+ship;RAG+%C2%B7+LangGraph+%C2%B7+Text-to-SQL+%C2%B7+MCP;LoRA+fine-tuning+%C2%B7+PyTorch+%C2%B7+multi-GPU+training;Spring+Boot+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Angular;Open+to+Summer+2027+internships" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=640&lines=I+build+AI+agents+that+are+safe+to+ship;RAG+%C2%B7+LangGraph+%C2%B7+Text-to-SQL+%C2%B7+MCP;LoRA+fine-tuning+%C2%B7+PyTorch+%C2%B7+multi-GPU+training;Spring+Boot+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Angular;Open+to+Spring+%26+Summer+2027+internships" alt="Typing intro" />
   </a>
 </p>
 
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Summer%202027%20internships-059669?style=flat" alt="Open to Summer 2027 internships" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Spring%20%26%20Summer%202027%20internships-059669?style=flat" alt="Open to Spring and Summer 2027 internships" />
 </p>
 
 <p align="center">
@@ -120,6 +120,6 @@
 
 ### 🤝 Let's connect
 
-📫 Open to **Summer 2027 internships** in AI/ML engineering and software engineering. The fastest way to reach me is **[manjunadh_2001@tamu.edu](mailto:manjunadh_2001@tamu.edu)**, or see my **[portfolio](https://manjunadh-abbanaboina.vercel.app)**.
+📫 Open to **Spring and Summer 2027 internships** in AI/ML engineering and software engineering. The fastest way to reach me is **[manjunadh_2001@tamu.edu](mailto:manjunadh_2001@tamu.edu)**, or see my **[portfolio](https://manjunadh-abbanaboina.vercel.app)**.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:4f46e5,100:7c3aed&section=footer" alt="" />
