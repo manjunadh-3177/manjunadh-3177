@@ -69,14 +69,14 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://drive.google.com/file/d/1URhimCcWyFcDiYkOBGxiS-9sk9YPquxa/view?usp=sharing">🏆 Accelerating CLIP Training</a></h4>
-      <b>1st place</b>, Texas A&M graduate ML course competition (team of 2). Validation score 16.55 → 21.35 (+29%), ImageNet zero-shot top-1 24.5% → 34.3%, 5x faster training steps.<br><br>
+      <b>1st place</b>, Texas A&M graduate ML course competition. Validation score 16.55 → 21.35 (+29%), ImageNet zero-shot top-1 24.5% → 34.3%, 5x faster training steps.<br><br>
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
       <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
       <img src="https://img.shields.io/badge/Slurm%20%C2%B7%20A100-334155?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/manjunadh-3177/email-security-slm">🛡️ PhishGuard</a></h4>
-      LoRA-fine-tuned Gemma-2-2B that flags phishing and explains why, served 4-bit in a Gmail add-on. <b>Recall 0.18 → 0.95</b> at 0.98 precision (team project).<br><br>
+      LoRA-fine-tuned Gemma-2-2B that flags phishing and explains why, served 4-bit in a Gmail add-on. <b>Recall 0.18 → 0.95</b> at 0.98 precision.<br><br>
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
       <img src="https://img.shields.io/badge/PEFT%20%2F%20LoRA-334155?style=flat-square" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
