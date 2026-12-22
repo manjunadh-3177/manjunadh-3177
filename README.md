@@ -17,7 +17,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=manjunadh-3177&label=Profile%20views&color=4f46e5&style=flat" alt="Profile views" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Summer%202027%20internships-059669?style=flat" alt="Open to Summer 2027 internships" />
 </p>
 
